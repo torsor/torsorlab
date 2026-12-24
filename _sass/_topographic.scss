@@ -414,3 +414,16 @@ a.card:hover { border-color: var(--violet); transform: translateY(-2px); }
 .page-head__lede {
   margin: 0 0 44px;
 }
+
+// preprints list on /about/
+.preprints {
+  list-style: none;
+  padding-left: 0;
+  li + li { margin-top: 14px; }
+}
+.preprints__meta {
+  display: block;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}

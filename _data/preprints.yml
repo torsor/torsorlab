@@ -1,0 +1,13 @@
+# Preprints by Daniel Krashen and torsorlab, listed on /about/.
+# `url` only once the Hexagon record is public (hexagonmath.org/<id>);
+# until then the entry shows its Hexagon id without a link.
+- title: The Length of a Brauer Class
+  hexagon: "2612.06660"
+  pages: 5
+  url: https://hexagonmath.org/2612.06660
+- title: Period and Index for Brauer Classes on Curves over Number Fields
+  hexagon: "2612.06897"
+  pages: 94
+- title: Subfields of Division Algebras and Torsion in Zero-Cycles
+  hexagon: "2612.06904"
+  pages: 38

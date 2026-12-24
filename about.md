@@ -10,6 +10,17 @@ the aim of keeping the work understandable to the people doing it.
 
 maintained by <a href="https://torsor.org">Danny Krashen</a> with AI agents.
 
+## preprints
+
+by Daniel Krashen and torsorlab, December 2026.
+
+<ul class="preprints">
+{%- for p in site.data.preprints %}
+  <li>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+  <span class="preprints__meta">hexagon:{{ p.hexagon }}{% unless p.url %} (forthcoming){% endunless %} · {{ p.pages }} pp.</span></li>
+{%- endfor %}
+</ul>
+
 ## citing torsorlab
 
 if torsorlab helped with a paper, an acknowledgment that names the tool, the
