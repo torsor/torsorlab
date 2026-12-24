@@ -17,4 +17,10 @@ lede: research, writing, and tools for mathematical work with AI agents.
     <p>choose a task and ask your own agent to set up and run a tool.</p>
     <span>choose a task →</span>
   </a>
+  <a class="home-path" href="/research/">
+    <svg class="home-path__icon" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 10h20l10 10v34H18z"/><path d="M38 10v10h10"/><path d="M25 32h16M25 39h16M25 46h10"/></svg>
+    <h2>research</h2>
+    <p>preprints by Daniel Krashen and torsorlab.</p>
+    <span>read the papers →</span>
+  </a>
 </nav>
